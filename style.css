@@ -1,0 +1,17 @@
+#output, #main {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    padding: 20px;
+    background-color: #606c38;
+    color: #fefae0;
+    margin-top: 1%;
+    border-radius: 10px;
+} 
+
+#button-div {
+    text-align: center;
+}
+
+body {
+    background-color: #65743A
+} 
